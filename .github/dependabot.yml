@@ -1,0 +1,26 @@
+# - gitsubmodule (daily): moves lib/markdown-pages to the latest commit of
+#   schreibtischhelden/markdown-pages.js.
+# - github-actions: keeps the actions in .github/workflows/ up to date.
+version: 2
+updates:
+  - package-ecosystem: gitsubmodule
+    directory: /
+    schedule:
+      interval: daily
+      time: "06:00"
+      timezone: Europe/Berlin
+    allow:
+      - dependency-name: lib/markdown-pages
+    commit-message:
+      prefix: chore(deps)
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: tuesday
+    commit-message:
+      prefix: ci(deps)
+    groups:
+      actions:
+        patterns: ["*"]

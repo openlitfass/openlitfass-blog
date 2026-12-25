@@ -1,0 +1,8 @@
+{
+	"main": [
+		{ "title": "Home", "href": ".", "search": false },
+		{ "title": "Archive", "page": "archive", "search": false },
+		{ "title": "Docs", "href": "https://docs.openlitfass.org" },
+		{ "title": "Feed", "href": "feed.xml" }
+	]
+}

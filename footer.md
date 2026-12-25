@@ -1,0 +1,1 @@
+openLitfass Blog · made with [markdown-pages.js](https://github.com/schreibtischhelden/markdown-pages.js) · <button id="light-toggle" type="button" class="outline secondary" aria-label="Toggle light and dark mode">🌗</button>
