@@ -153,44 +153,110 @@ main .mdp-tags li {
     color: var(--pico-muted-color);
 }
 
-/* openLitfass colours, after the core's default tokens (web/css/tokens.css) */
+/* Colours and header of openlitfass.org */
+/* !important: user-styles.css of markdown-pages.js sets its primary colour that way */
 
 :root:not([data-theme="dark"]) {
-    --pico-background-color: #F4F4F2;
-    --pico-color: #1C1C1B;
-    --pico-muted-color: #5D6266;
-    --pico-muted-border-color: #DFDFDF;
-    --pico-primary: #2F5A7A;
-    --pico-primary-hover: #2F3E4E;
+    --pico-background-color: #f6f5f1;
+    --pico-color: #1c1c1b;
+    --pico-h1-color: #1c1c1b;
+    --pico-muted-color: #5d6266;
+    --pico-muted-border-color: #e2e0da;
+    --pico-primary: #B4532A !important;
+    --pico-primary-hover: #8f4121 !important;
+    --pico-primary-underline: rgb(180 83 42 / .5) !important;
 }
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme]) {
-        --pico-background-color: #151D25;
-        --pico-color: #F4F4F2;
-        --pico-muted-color: #A3ACB6;
-        --pico-muted-border-color: #34414E;
-        --pico-primary: #93B6C4;
-        --pico-primary-hover: #E6E9EC;
+        --pico-background-color: #14181c;
+        --pico-color: #eceae4;
+        --pico-h1-color: #eceae4;
+        --pico-muted-color: #a3a9ae;
+        --pico-muted-border-color: #2f363d;
+        --pico-primary: #d9774c !important;
+        --pico-primary-hover: #f0a37e !important;
+        --pico-primary-underline: rgb(217 119 76 / .5) !important;
     }
 }
 
 [data-theme="dark"] {
-    --pico-background-color: #151D25;
-    --pico-color: #F4F4F2;
-    --pico-muted-color: #A3ACB6;
-    --pico-muted-border-color: #34414E;
-    --pico-primary: #93B6C4;
-    --pico-primary-hover: #E6E9EC;
+    --pico-background-color: #14181c;
+    --pico-color: #eceae4;
+    --pico-h1-color: #eceae4;
+    --pico-muted-color: #a3a9ae;
+    --pico-muted-border-color: #2f363d;
+    --pico-primary: #d9774c !important;
+    --pico-primary-hover: #f0a37e !important;
+    --pico-primary-underline: rgb(217 119 76 / .5) !important;
+}
+
+body > header {
+    justify-content: flex-start;
+    background: #2F3E4E;
+    color: #fff;
+    padding: 0.5rem max(1rem, calc((100% - 65rem) / 2)) !important;
+}
+
+body > header nav,
+body > header p {
+    --pico-primary: #fff !important;
+    --pico-primary-hover: #f0a37e !important;
+    --pico-color: #fff;
+    width: auto;
+}
+
+body > header .mdp-menu-main {
+    margin: 0 0 0 auto;
 }
 
 .brand {
-    width: 100%;
-    justify-content: center;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    font-size: 1.2rem;
+    gap: 0.6rem;
+    font-size: 1.15rem;
     font-weight: 700;
+    color: #fff;
+}
+
+.brand:hover {
+    color: #fff;
+}
+
+.brand-accent {
+    fill: #B4532A;
+}
+
+@media (max-width: 40rem) {
+    body > header .mdp-menu-main {
+        margin: 0;
+    }
+}
+
+body > header a,
+.brand {
+    color: #fff;
+}
+
+/* user-styles.css gives links in the light theme a fixed colour */
+[data-theme] main a:not([role="button"]),
+[data-theme] footer a {
+    color: var(--pico-primary);
+}
+
+[data-theme] body > header a,
+[data-theme] body > header a[aria-current] {
+    color: #fff;
+}
+
+[data-theme] body > header .docs-search-results {
+    --pico-color: #1c1c1b;
+}
+
+[data-theme="dark"] body > header .docs-search-results {
+    --pico-color: #eceae4;
+}
+
+[data-theme] body > header .docs-search-results a {
     color: var(--pico-color);
 }
