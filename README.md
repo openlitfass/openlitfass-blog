@@ -14,6 +14,9 @@ submodule) and published with GitHub Pages. The blog is written in British Engli
 4. After changing the content of a published post, add `<!--updated YYYY-MM-DD-->` below the title.
 5. Open a pull request. A post is published when it is merged.
 
+In the text and title of a post, say when something happened by month only (`November 2026`):
+no days, weekdays or day counts. The date in the file name stays a full date.
+
 A word like `#docker` in the text becomes a tag; write `\#docker` where it should stay plain text.
 
 ## Layout
